@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الأثاث العصري</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" id="main-nav">
+        <div class="nav-profile">
+            <span class="logo">Furniture</span>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-video" id="hero">
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="vedio.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>أثاث منزلك بتصميم عصري</h1>
+            <p>جودة تدوم وتفاصيل تناسب ذوقك</p>
+        </div>
+    </section>
+    <section class="admin-panel">
+    <h2>إضافة منتج جديد</h2>
+    <input type="text" id="prod-name" placeholder="اسم المنتج">
+    <input type="text" id="prod-price" placeholder="السعر">
+    <div style="display:flex; flex-direction:column;">
+        <input type="text" id="prod-img" placeholder="اسم ملف الصورة (مثلاً: sofa.jpg)">
+        <small style="color: #aaa; font-size: 12px; margin-bottom: 10px;">
+            * يجب وضع الصورة في نفس مجلد المشروع وكتابة اسمها هنا
+        </small>
+    </div>
+    <button onclick="addProduct()">عرض المنتج</button>
+</section>
+
+    <section id="products" class="products-section">
+        <h2>منتجاتنا</h2>
+        <div class="products-grid">
+           
+ <div class="card">
+    <img src="bathroom.jpg" alt=" حمام ">
+    <h3> الحمام </h3>
+    <p>السعر: 10,000 ج.م</p>
+</div>
+ <div class="card">
+    <img src="Children's room.jpg" alt="غرفة اطفال">
+    <h3>غرفة اطفال</h3>
+    <p>السعر: 14,000 ج.م</p>
+</div>
+<div class="card">
+    <img src="pexels-introspectivedsgn-9258340.jpg" alt=" دولاب ">
+    <h3> دولاب </h3>
+    <p>السعر: 1200 ج.م</p>
+</div>
+<div class="card">
+    <img src="bed.jpg" alt=" سرير ">
+    <h3> السرير </h3>
+    <p>السعر: 5000 ج.م</p>
+</div>
+<div class="card">
+    <img src="Dining room.jpg" alt="غرفة طعام">
+    <h3>غرفة طعام</h3>
+    <p>السعر: 12,000 ج.م</p>
+</div>
+<div class="card">
+    <img src="sofa.jpg" alt="كنبة">
+    <h3>كنبة مودرن</h3>
+    <p>السعر: 8,500 ج.م</p>
+</div>
+<div class="card">
+    <img src="office.jpg" alt="مكتب">
+    <h3>مكتب عمل</h3>
+    <p>السعر: 4,000 ج.م</p>
+</div>
+        </div>
+    </section>
+    <section id="booking" class="booking-section">
+    <h2>احجز قطعتك الآن</h2>
+    <form id="booking-form">
+        <input type="text" placeholder="اسم الكريم" required>
+        <input type="tel" placeholder="رقم الهاتف" required>
+        <select>
+            <option value="">اختر المنتج</option>
+            <option value="bedroom">غرفة نوم</option>
+            <option value="dining">غرفة طعام</option>
+            <option value="sofa">كنبة مودرن</option>
+            <option value="office">مكتب عمل</option>
+             <option value="office"> كنبة مودرن</option>
+              <option value="office"> دولاب</option>
+               <option value="office"> السرير</option>
+                <option value="office"> الحمام</option>
+        </select>
+        <button type="submit">إرسال طلب الحجز</button>
+    </form>
+</section>
+
+    <section id="contact" class="contact-section">
+        <h2>تواصل معنا</h2>
+        <p>يسعدنا خدمتك وتلبية احتياجات منزلك، تواصل معنا عبر:</p>
+        <div class="contact-info">
+            <h3>📱 هاتف:</h3>
+            <a href="tel:01211949971">01211949971</a>
+        </div>
+    </section>
+<script src="main.js"></script>
+</body>
+</html>
